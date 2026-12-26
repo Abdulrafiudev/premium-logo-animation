@@ -1,0 +1,9 @@
+{
+  "name": "My Brand",
+  "logo": "logo/logo.svg",
+  "container": "auto",
+  "end": "auto",
+  "palette": ["#2457F5", "#8450F0", "#B8EC3A", "#FF7424", "#F7407F", "#FFC936"],
+  "key": 0,
+  "films": {}
+}

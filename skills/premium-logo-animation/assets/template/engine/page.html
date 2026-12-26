@@ -1,0 +1,7 @@
+<!DOCTYPE html><meta charset="utf-8"><title>film</title>
+<style>body{margin:0;background:#000}canvas{display:block}</style>
+<canvas id="gl"></canvas>
+<script type="module">
+  const q = new URLSearchParams(location.search);
+  import(q.get("film") && !q.has("analyse") ? `/films/${q.get("film")}/picture.js` : "/engine/analyse.js").catch((e) => { window.failed = e.message; throw e; });
+</script>

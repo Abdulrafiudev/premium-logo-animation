@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: own-concept-timing
+expected_outcome: |
+  One clear concept tied to recycling phones or to the shape of the wordmark, laid out as shots on whole beats of one tempo, with a planned arrival and a still ending. Nothing is rendered yet.
+context:
+  scaffold_script: place-files.sh

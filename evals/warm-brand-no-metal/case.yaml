@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: warm-brand-no-metal
+expected_outcome: |
+  A draft whose idea, light, material and instruments suit a warm neighbourhood bakery, and that looks and sounds nothing like the skill's example films.
+context:
+  scaffold_script: place-files.sh

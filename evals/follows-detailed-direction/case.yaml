@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: follows-detailed-direction
+expected_outcome: |
+  A draft that is recognisably the film the person described, shot by shot, with nothing they ruled out and no replacement idea.
+context:
+  scaffold_script: place-files.sh
