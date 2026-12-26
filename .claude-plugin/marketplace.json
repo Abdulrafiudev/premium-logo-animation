@@ -1,7 +1,14 @@
 {
   "name": "premium-logo-animation",
-  "owner": { "name": "Abdulrafiudev" },
+  "description": "Premium logo films, made by Claude from your logo.",
+  "owner": {
+    "name": "Abdulrafiudev"
+  },
   "plugins": [
-    { "name": "premium-logo-animation", "source": "./", "description": "Turn any logo into a premium logo film with its own original idea, look and sound." }
+    {
+      "name": "premium-logo-animation",
+      "source": "./",
+      "description": "Turn any logo into a premium logo film with its own original idea, look and sound."
+    }
   ]
 }

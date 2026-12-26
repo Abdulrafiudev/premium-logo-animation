@@ -85,3 +85,7 @@ Yes, it's yours. Only use a logo you are allowed to use.
 ---
 
 Want to know how it works inside? Read [SKILL.md](skills/premium-logo-animation/SKILL.md). Free to use under the [MIT licence](LICENSE).
+
+<img src="logo.png" width="56" alt="Logo of Abdulrafiudev">
+
+Made by [Abdulrafiudev](https://github.com/Abdulrafiudev)

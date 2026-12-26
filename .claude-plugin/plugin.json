@@ -1,7 +1,23 @@
 {
   "name": "premium-logo-animation",
+  "displayName": "Premium Logo Animation",
   "description": "Turn any logo into a premium logo film with its own original idea, look and sound. Includes the creative process and a working render toolkit.",
-  "version": "1.0.0",
+  "version": "1.0.1",
+  "icon": "./logo.png",
+  "author": {
+    "name": "Abdulrafiudev",
+    "url": "https://github.com/Abdulrafiudev"
+  },
+  "homepage": "https://github.com/Abdulrafiudev/premium-logo-animation",
+  "repository": "https://github.com/Abdulrafiudev/premium-logo-animation",
   "license": "MIT",
-  "keywords": ["logo", "animation", "motion-design", "ident", "video", "webgl", "sonic-logo"]
+  "keywords": [
+    "logo",
+    "animation",
+    "motion-design",
+    "ident",
+    "video",
+    "webgl",
+    "sonic-logo"
+  ]
 }
